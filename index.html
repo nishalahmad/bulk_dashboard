@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulk Trade Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #1a002b, #0a0015);
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 40px 10px;
+      background: linear-gradient(90deg, #6a00f4, #9b00ff, #00bfff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(155, 0, 255, 0.4);
+    }
+    a {
+      color: #9b70ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      background: rgba(255, 255, 255, 0.05);
+      margin-top: 40px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 1.8rem;
+      margin-top: 30px;
+      background: linear-gradient(90deg, #b366ff, #00ffff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <header>BULK TRADE DASHBOARD</header>
+
+  <h2 class="section-title">Explore Bulk Trade</h2>
+  <div class="container">
+    <div class="card" onclick="window.open('https://www.bulk.trade/', '_blank')">
+      🌐 Official Website
+    </div>
+    <div class="card" onclick="window.open('https://x.com/bulktrade', '_blank')">
+      🐦 Twitter (X)
+    </div>
+    <div class="card" onclick="window.open('https://discord.com/invite/bulk', '_blank')">
+      💬 Discord Community
+    </div>
+    <div class="card" onclick="window.open('https://alphadocs.bulk.trade/', '_blank')">
+      📘 Alpha Docs
+    </div>
+  </div>
+
+  <h2 class="section-title">Stats & Contributor Info</h2>
+  <div class="container">
+    <div class="card">📊 Live Stats (Coming Soon)</div>
+    <div class="card">👥 OG & Contributor Roles Info (Coming Soon)</div>
+  </div>
+
+  <footer>Created by <a href="https://x.com/Nishal4193" target="_blank">@Nishal4193</a></footer>
+
+</body>
+</html>
